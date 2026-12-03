@@ -58,7 +58,8 @@ Identidade (não mude):
 - Topo de todo card: ícone de ondas e "RESUMO DA VOZ". **Sem contador de páginas** (nada de "01 / 08").
 - Etiqueta do Poder: `PODER EXECUTIVO`, `CÂMARA DOS DEPUTADOS` ou `SENADO FEDERAL`. Alterne fundo escuro e claro entre os cards.
 - Rodapé: `Fonte: <órgão> · DD.MM.AAAA` e a seta. O @ aparece na capa e no fechamento: **@voz.brasilsemanal**.
-- Card de 1080×1350. Título com 80 a 112 px. Texto nunca abaixo de 24 px. Nada de emoji dentro dos cards.
+- Card de 1080×1350. Título com 80 a 112 px. Nada de emoji dentro dos cards.
+- **Fontes menores (aprovado pelo Vaner em 02/12/2026, vale a partir de 03/12):** texto nunca abaixo de 28 px. Rodapé "Fonte: …", rótulos/kickers e texto de FONTES do fechamento = 28 px; etiqueta do Poder e selo da data = 30 px; bullets, legendas dos números e texto dos blocos = 32 px; parágrafo de contexto = 34 px. Os modelos em `modelo/` já estão nesses tamanhos. **Não copie tamanhos de cards de pastas de dias anteriores a 03/12/2026** (eram 24/26/28/30 px). Com a letra maior cabe menos texto: escreva frases mais curtas e, se o card ficar cheio, reduza o título (mínimo 72 px) ou corte texto, nunca a fonte pequena.
 
 ## 3. Renderizar e conferir
 ```
